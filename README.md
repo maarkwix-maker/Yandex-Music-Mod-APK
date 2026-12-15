@@ -1,42 +1,5 @@
 🎵 Yandex Music MOD
 
-**A modified version of Yandex Music with enhanced features, customization options, and an improved user interface.**
-
----
-
- ✨ Features
-
- 🎨 Personalization
-- Customization of the main menu.
-- Support for custom fonts.
-- Individual app design.
-
- 🎚️ Equalizer
-- Built‑in equalizer.
-- Ability to adjust sound.
-- More control over music playback.
-
- 📥 Downloading music
-- Additional options for downloading tracks.
-- Convenient management of your music collection.
-
- ⚡ Improved interface
-- User‑friendly navigation.
-- Thoughtful arrangement of elements.
-- Comfortable use of the app.
-
- 🔓 Extended features
-- Changes related to paid access restrictions.
-- Additional features compared to the standard app.
-
----
-
- 📸 Screenshots
-
-*Screenshots of the modified app will be posted here.*
-
----
-
  📦 Installation
 
 1. Go to the **Releases** section.
